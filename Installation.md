@@ -1,4 +1,8 @@
-Long term, we want to enable installing wenum through a simple pip install. Currently, it's a few manual commands. A typical workflow for installing could be:
+# Multiple steps for installing something is too much!
+Long term, we want to enable installing wenum through a simple pip install (see https://github.com/WebFuzzForge/wenum/issues/22). 
+
+# Instructions
+Until then, it's a few manual commands. A typical workflow for installing could be as follows:
 
 First, it is recommended to create a [virtualenv](https://docs.python.org/3/library/venv.html) to avoid installing the project dependencies into the system packages:
 
