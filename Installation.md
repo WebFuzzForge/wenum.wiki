@@ -28,3 +28,7 @@ poetry install
 Since this repo contains linkfinder as a submodule, it is recommended to adjust the pulling command to include changes of it as well. Execute `git pull --recurse-submodules` to pull those changes, too.
 
 To ensure being in the newest commit of submodules (here: linkfinder), execute `git submodule update --remote`
+
+# Plugins
+
+To utilize the `gau` plugin, you will need to install it first (it needs to be in your path): https://github.com/lc/gau
