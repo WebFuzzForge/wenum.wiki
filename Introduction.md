@@ -1,4 +1,3 @@
-# Introduction
 wenum is a wfuzz fork. The tool itself has a great documentation, but in short: wenum is supposed to help you enumerate a target web application's available directories. As primitive as this may sound, if you don't have the source code is not an easy task, and there are multiple great tools (ffuf, feroxbuster, and, well, wfuzz to name a few) that will help you with this problem.
 
 ## Did you just say "multiple great tools with the same use case"?
